@@ -11,7 +11,10 @@ Ce projet consiste en un Lab d'une semaine sur VMware pour appréhender la virtu
 le projet se découpe en plusieurs briques : 
 
 * **Update manager :**
+Update manager permet de vérifier et de patcher automatiquement les hôtes ESXI d'un cluster et/ou d'un datacenter. Cela inclus les extensions tel que VMware-tools, les patch et les mises à niveaux.
 
+	* Pour le configurer c'est assez simple. Il faut se rendre sur l'onglet Update Manager du menu depuis Vcenter :
+	* Puis créer une "baseline" qui match ce qu'on souhaite faire, dans notre cas les patch seulement :
 
 * **DRS :**
 
